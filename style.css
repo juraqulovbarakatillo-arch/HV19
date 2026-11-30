@@ -1,0 +1,275 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    color: #1b1b1b;
+}
+.a1{
+    width: 100%;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.a2{
+    font-size: 22px;
+    font-weight: 900;
+}
+.a3{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+.a3 a{
+    text-decoration: none;
+    color: black;
+    font-size: 12px;
+    font-weight: bold;
+}
+.a4{
+    background-color: #1b1b1b;
+    color: white;
+    padding: 14px 20px;
+    border-radius: 4px;
+}
+.a5{
+    padding: 50px 7%;
+}
+.a6{
+    font-size: 48px;
+    font-weight: 900;
+    max-width: 800px;
+    line-height: 1.1;
+}
+.a7{
+    margin-top: 20px;
+    color: #777;
+    font-size: 14px;
+}
+.a8{
+    margin-top: 40px;
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+.a9{
+    margin-top: 20px;
+    font-size: 16px;
+}
+.a10{
+    margin-top: 10px;
+    color: #aaa;
+    font-size: 12px;
+}
+.a11{
+    background: #1b1b1b;
+    color: white;
+    padding: 60px 7%;
+}
+.a12{
+    font-size: 30px;
+    margin-bottom: 40px;
+}
+.a13{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 30px;
+}
+.a14 h2{
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+.a14 h3{
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+.a14 p{
+    font-size: 12px;
+    color: #999;
+    line-height: 1.6;
+}
+.a15{
+    padding: 60px 7%;
+}
+.a16{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.a16 h2{
+    font-size: 30px;
+}
+.a17{
+    color: #45a9c7;
+    font-size: 50px;
+}
+.a18{
+    margin-top: 20px;
+    color: #888;
+    font-size: 14px;
+}
+.a19{
+    padding: 40px 7%;
+}
+.a20{
+    font-size: 32px;
+}
+.a21{
+    margin-top: 15px;
+    color: #888;
+}
+.a22{
+display: flex;
+justify-content: space-between ;
+}
+.a23 img{
+    width: 100%;
+}
+.a23 h3{
+    margin-top: 15px;
+    font-size: 18px;
+}
+.a23 p{
+    margin-top: 10px;
+    color: #999;
+    font-size: 13px;
+}
+.a24{
+    background: #f7f7f7;
+    padding: 60px 7%;
+}
+.a25{
+    font-size: 32px;
+    margin-bottom: 50px;
+}
+.a26{
+  display: flex; 
+}
+.a27{
+    font-size: 25px;
+    font-weight: 900;
+    color: #555;
+    text-align: center;
+}
+.a28{
+    background: #1b1b1b;
+    color: white;
+    padding: 60px 7%;
+}
+.a29{
+    font-size: 14px;
+    color: #999;
+}
+.a30{
+    font-size: 38px;
+    margin-top: 20px;
+}
+.a31{
+    margin-top: 30px;
+    border: 1px solid #444;
+    padding: 15px 25px;
+    color: white;
+    background: transparent;
+}
+.a32{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 30px;
+    margin-top: 50px;
+}
+.a33{
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+.a33 a{
+    color: #aaa;
+    text-decoration: none;
+    font-size: 13px;
+}
+.a34{
+    color: #45a9c7 !important;
+}
+.a35{
+    margin-top: 50px;
+    color: #777;
+    font-size: 12px;
+}
+@media(max-width: 510px){
+    .a1 a{
+        display: none;
+    }
+    .a2{
+        font-size: 17px;
+    }
+    .a4{
+        display: none;
+    }
+    .a5{
+        padding: 35px 20px;
+    }
+    .a6{
+        font-size: 32px;
+    }
+    .a8{
+        height: 230px;
+    }
+    .a11{
+        padding: 40px 20px;
+    }
+    .a12{
+        font-size: 27px;
+    }
+    .a13{
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    .a14 h2{
+        font-size: 40px;
+    }
+    .a15{
+        padding: 40px 20px;
+    }
+    .a16 h2{
+        font-size: 25px;
+    }
+    .a19{
+        padding: 40px 20px;
+    }
+    .a20{
+        font-size: 28px;
+    }
+    .a22{
+        flex-direction: column;
+    }
+.a23 img{
+        height: 230px;
+    }
+    .a24{
+        padding: 40px 20px;
+    }
+    .a26{
+        flex-direction: column;
+    }
+    .a27{
+        font-size: 18px;
+    }
+    .a28{
+        padding: 40px 20px;
+    }
+    .a30{
+        font-size: 28px;
+    }
+    .a32{
+      flex-direction: column;
+    }
+    .a33{
+        flex-direction: column;
+    }
+    .a34{
+        flex-direction: column;
+    }
+}
